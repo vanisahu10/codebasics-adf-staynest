@@ -1,0 +1,16 @@
+{
+	"name": "adfcodebasicslearning",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d98a5ba6-bc65-42a9-91bc-475086fcccef",
+		"tenantId": "6a582bcd-3332-45de-aa3c-6159653973c3"
+	}
+}
