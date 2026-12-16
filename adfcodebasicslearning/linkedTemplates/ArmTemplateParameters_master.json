@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfcodebasicslearning"
+		},
+		"LS_adls_accountKey": {
+			"value": ""
+		},
+		"LSstaynest_accountKey": {
+			"value": ""
+		},
+		"LS_adls_properties_typeProperties_url": {
+			"value": "https://tsttest121.dfs.core.windows.net/"
+		},
+		"LSstaynest_properties_typeProperties_url": {
+			"value": "https://tsttest121.dfs.core.windows.net/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
